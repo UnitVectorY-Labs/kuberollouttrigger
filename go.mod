@@ -3,7 +3,7 @@ module github.com/UnitVectorY-Labs/kuberollouttrigger
 go 1.27.0 // GOVERSION
 
 require (
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/redis/go-redis/v9 v9.23.0
 	k8s.io/api v0.37.2
 	k8s.io/apimachinery v0.37.2
